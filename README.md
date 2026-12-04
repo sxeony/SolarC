@@ -82,7 +82,7 @@ This data is used to train the **EfficientNetB0** model to detect skin condition
 피부 사진 촬영 → 분류 결과 확인(참고 정보) → 챗봇에 질문 → 주변 의료기관 찾기 · 영상통화
 ```
 
-## 내 역할 (김서연)
+## 내 역할
 
 - 백엔드: 앱에서 받은 이미지를 분류 모델에 전달하고 결과를 화면으로 돌려주는 연결
 - Gemini 챗봇을 앱에 연동
