@@ -84,7 +84,6 @@ This data is used to train the **EfficientNetB0** model to detect skin condition
 
 ## 내 역할 (김서연)
 
-- 팀원이 디자인한 화면을 Flutter로 구현 (Flutter는 이 프로젝트에서 새로 학습)
 - 백엔드: 앱에서 받은 이미지를 분류 모델에 전달하고 결과를 화면으로 돌려주는 연결
 - Gemini 챗봇을 앱에 연동
 - 지도 기반 주변 의료기관 탐색, Jitsi 영상통화 연결
